@@ -1,0 +1,17 @@
+# Cache Sass (file otomatis, nggak perlu di repo)
+template/sass/.sass-cache/
+
+# Foto yang diunggah pengguna (foto_default.png tetap ikut)
+apps/admin/foto/*
+apps/dosen/foto/*
+apps/mahasiswa/foto/*
+!apps/admin/foto/foto_default.png
+!apps/dosen/foto/foto_default.png
+!apps/mahasiswa/foto/foto_default.png
+
+# File editor dan sistem
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
